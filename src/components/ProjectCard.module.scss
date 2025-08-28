@@ -1,0 +1,20 @@
+.carouselRtl {
+    direction: rtl;
+}
+.carousel {
+    :global {
+        .cursor-interactive {
+            .transition-micro-medium {
+                left: 0;
+                right: auto;
+                transform: rotate(180deg);
+            }
+            &:first-child {
+                .transition-micro-medium {
+                    left: auto;
+                    right: 0;
+                }
+            }
+        }
+    }
+}
